@@ -2,3 +2,5 @@
 .vflow-log/
 
 .venv/
+data/
+outputs/

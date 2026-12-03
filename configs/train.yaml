@@ -1,0 +1,9 @@
+seed: 0
+data_root: data
+batch_size: 128
+lr: 1.0e-4
+steps: 200000
+ema_decay: 0.9999
+log_every: 100
+sample_every: 5000
+model: {img_size: 32, patch: 2, in_ch: 3, dim: 384, depth: 12, heads: 6, num_classes: 10}
