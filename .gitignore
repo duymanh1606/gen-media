@@ -2,5 +2,8 @@
 .vflow-log/
 
 .venv/
-data/
+/data/
 outputs/
+
+__pycache__/
+*.py[cod]
