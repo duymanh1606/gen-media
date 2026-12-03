@@ -1,0 +1,56 @@
+[project]
+name = "gen-media"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "duymanh1606", email = "manhtooc1601@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "einops>=0.8.2",
+    "hydra-core>=1.3",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "safetensors>=0.8.0",
+    "torch>=2.6",
+    "torchvision>=0.29.2",
+    "tqdm>=4.70.1",
+]
+
+[project.scripts]
+gen-media = "gen_media:main"
+
+[project.optional-dependencies]
+data = [
+    "datasets>=5.2.0",
+    "webdataset>=1.0.2",
+]
+video = [
+    "av>=19.0.2",
+]
+eval = [
+    "torchmetrics[image]>=1.9.0",
+]
+compare = [
+    "accelerate>=1.16.0",
+    "diffusers>=0.43.0",
+    "peft>=0.22.0",
+    "transformers>=5.25.0",
+]
+log = [
+    "wandb>=0.31.2",
+]
+app = [
+    "gradio>=6.33.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
